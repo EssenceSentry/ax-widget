@@ -7,7 +7,9 @@
 
 **Keep an eye on agent work without reopening every conversation.** AX Widget puts Claude and Codex allowance, recent updates, and running jobs in a small native Mac interface. Expand it to read the context, then return to the original app or attach to the running command.
 
-**[Watch a job reattach →](https://github.com/EssenceSentry/ax/blob/main/docs/reattach.md)** · [Build and preview](#build) · [Explore ax](https://github.com/EssenceSentry/ax)
+**[Watch the same command reattach in Terminal](https://github.com/EssenceSentry/ax/blob/main/docs/reattach.md)** · [Build and preview](#build) · [Install ax](https://github.com/EssenceSentry/ax#install)
+
+In the recorded workflow, [ax](https://github.com/EssenceSentry/ax) keeps the command running after the launch terminal closes. AX Widget surfaces the job and opens the terminal attachment.
 
 - **Useful at a glance.** Compact provider rings expand into conversation updates and task progress.
 - **A route back to the actual work.** Native conversation links and Terminal reattachment connect the summary to its source.
